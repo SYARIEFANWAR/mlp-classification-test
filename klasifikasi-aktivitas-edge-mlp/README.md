@@ -2,8 +2,6 @@
 
 Klasifikasi aktivitas manusia **secara real-time di perangkat (edge)** memakai sensor akselerometer MPU6050 dan model **Multi-Layer Perceptron (MLP)** yang berjalan langsung di **ESP32**. Hasil prediksi ditampilkan di layar OLED dan dikirim ke IoT Platform RESLAB FILKOM UB lewat MQTT TLS.
 
-Proyek ini dikerjakan untuk tugas besar mata kuliah *Edge Intelligence and Computing*, Program Studi Teknik Komputer, Universitas Brawijaya.
-
 **Penulis:** Syarief Choirul Anwar
 
 ---
